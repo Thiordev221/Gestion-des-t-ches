@@ -5,7 +5,7 @@ if (session_status() === PHP_SESSION_NONE) session_start();
 <!-- Modern Bootstrap sidebar -->
 <nav id="appSidebar" class="d-flex flex-column bg-white border-end" style="width:260px; min-height:100vh; position:fixed; top:0; left:0; z-index:1030;">
     <div class="p-3 border-bottom">
-        <a href="index.php" class="d-flex align-items-center text-decoration-none">
+        <a href="index.php?page=tache" class="d-flex align-items-center text-decoration-none">
             <span class="fs-5 fw-bold">Gestion des tâches</span>
         </a>
     </div>
@@ -15,7 +15,7 @@ if (session_status() === PHP_SESSION_NONE) session_start();
             <?php if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin'): ?>
             <li class="nav-item">
                 <a class="nav-link d-flex align-items-center" href="index.php?page=dashbord">
-                    <span class="me-2">🗒️</span> Dashbord
+                    <span class="me-2">📈</span> Dashbord
                 </a>
             </li>
             <?php endif; ?>
@@ -28,7 +28,7 @@ if (session_status() === PHP_SESSION_NONE) session_start();
             <?php if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin'): ?>
             <li class="nav-item">
                 <a class="nav-link d-flex align-items-center" href="index.php?page=admin">
-                    <span class="me-2">⚙️</span> Admin
+                    <span class="me-2">⚙️</span> Utilisateurs
                 </a>
             </li>
             <?php endif; ?>
